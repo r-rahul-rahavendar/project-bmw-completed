@@ -1,0 +1,48 @@
+playsinline for mobile behaiour
+preload="auto"  "Load video early"
+
+webkit-playsinline
+ Special support for:
+Safari
+iPhone browsers
+
+const     Variable =stores data.
+const name = "Rahul";
+getElementById("video") Means:"Find element whose id is video"
+
+final meaning:
+const video = document.getElementById("video");
+"Store the video element inside variable called video"
+
+addEventListener :-"Listen for something to happen" like user click scroll mouse enter
+
+loadedmetadata : "Video information finished loading"like duration frames size {JS doesn’t know video length.}
+
+() => {
+This is a function.
+Function =block of code that runs later.
+
+video.pause();  Stops normal playback. because scroll will control playback
+
+gsap.to(video, {  Means:"Animate the video"
+to() animate to some values
+example:
+gsap.to(".box",{
+  x:300
+});
+moves box TO x=300.
+
+currentTime: video.duration   "Move video from 0 sec
+to full duration"
+
+trigger: ".container",  Animation starts when: .container reaches viewport.
+
+start: "top top", top of container touches top of screen
+end: "+=3000", Animation continues for 3000px scroll
+
+scrub:true
+Connects:
+scroll to animation
+Without Scrub Animation plays automatically.
+
+leading : line height controls

@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>B M W</title>
+
+    <link rel="stylesheet" href="/style.css">
+    <!-- FAV ICON -->
+    <link
+      rel="shortcut icon"
+      href="./assets/BMW.svg.webp"
+      type="image/x-icon"
+    />
+
+    <!-- TAILWIND CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- FLOWBITE CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+    <!-- GSAP CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+
+    <!-- GOOGLE FONTS -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+<!-- Import the component  Model viewer CDN-->
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.2.0/model-viewer.min.js"></script>
+
+<!-- AOS -->
+ <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+ <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  </head>
+
+  <body>
+    <section id="navbar">
+        <nav
+          class="bg-neutral-primary text-white fixed w-full z-20 top-0 start-0 border-b border-default"
+        >
+          <div
+  class="max-w-screen-xl w-full flex items-center justify-between mx-auto px-4 py-3"
+>
+            <a
+  href="#home" 
+  class="flex items-center gap-2"
+>
+  <img
+    class="w-10 md:w-10 w-8"
+    src="./assets/BMW.svg.webp"
+    alt="BMW Logo"
+  />
+  <span
+    class="text-lg md:text-xl font-semibold text-white"
+  >
+    BMW
+  </span>
+</a>
+            <div
+              class="flex items-center md:order-2 space-x-1 md:space-x-0 rtl:space-x-reverse"
+            >
+              <button
+                type="button"
+                data-dropdown-toggle="language-dropdown-menu"
+                class="flex items-center text-heading bg-transparent box-border border border-transparent hover:bg-neutral-secondary-medium focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-base text-sm px-3 py-2 focus:outline-none"
+              >
+                <svg
+                  class="h-4 w-4 me-1.5"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9.00023 16.5C13.1425 16.5 16.5005 13.1421 16.5005 9C16.5005 4.85786 13.1425 1.5 9.00023 1.5C4.85797 1.5 1.5 4.85786 1.5 9C1.5 13.1421 4.85797 16.5 9.00023 16.5Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M8.67548 8.99996H16.5012C16.5012 8.32308 16.4109 7.66735 16.2428 7.04358H8.67548V8.99996Z"
+                    fill="#D80027"
+                  />
+                  <path
+                    d="M8.67548 5.08712H15.4004C14.9413 4.338 14.3543 3.67585 13.6699 3.13074H8.67548V5.08712Z"
+                    fill="#D80027"
+                  />
+                  <path
+                    d="M9.0005 16.5001C10.7655 16.5001 12.3878 15.89 13.6689 14.8698H4.33209C5.61318 15.89 7.23548 16.5001 9.0005 16.5001Z"
+                    fill="#D80027"
+                  />
+                  <path
+                    d="M2.60125 12.9132H15.4C15.7686 12.3118 16.0545 11.6543 16.2425 10.9567H1.75879C1.94679 11.6543 2.23265 12.3118 2.60125 12.9132Z"
+                    fill="#D80027"
+                  />
+                  <path
+                    d="M4.97397 2.67114H5.65741L5.0217 3.13297L5.26453 3.88024L4.62884 3.41841L3.99316 3.88024L4.20292 3.23468C3.6432 3.7009 3.15262 4.24713 2.74834 4.85575H2.96732L2.56266 5.14972C2.49962 5.25489 2.43915 5.36173 2.38121 5.47015L2.57444 6.06485L2.21393 5.80293C2.12432 5.99279 2.04235 6.18692 1.96867 6.3851L2.18156 7.04036H2.96732L2.33161 7.50219L2.57444 8.24947L1.93876 7.78764L1.55798 8.0643C1.51986 8.37066 1.5 8.6827 1.5 8.99941H8.99964C8.99964 4.85763 8.99964 4.36934 8.99964 1.5C7.51811 1.5 6.13703 1.92975 4.97397 2.67114ZM5.26453 8.24947L4.62884 7.78764L3.99316 8.24947L4.23599 7.50219L3.60028 7.04036H4.38604L4.62884 6.29309L4.87165 7.04036H5.65741L5.0217 7.50219L5.26453 8.24947ZM5.0217 5.31758L5.26453 6.06485L4.62884 5.60303L3.99316 6.06485L4.23599 5.31758L3.60028 4.85575H4.38604L4.62884 4.10848L4.87165 4.85575H5.65741L5.0217 5.31758ZM7.95461 8.24947L7.31893 7.78764L6.68325 8.24947L6.92608 7.50219L6.29037 7.04036H7.07613L7.31893 6.29309L7.56173 7.04036H8.34749L7.71178 7.50219L7.95461 8.24947ZM7.71178 5.31758L7.95461 6.06485L7.31893 5.60303L6.68325 6.06485L6.92608 5.31758L6.29037 4.85575H7.07613L7.31893 4.10848L7.56173 4.85575H8.34749L7.71178 5.31758ZM7.71178 3.13297L7.95461 3.88024L7.31893 3.41841L6.68325 3.88024L6.92608 3.13297L6.29037 2.67114H7.07613L7.31893 1.92386L7.56173 2.67114H8.34749L7.71178 3.13297Z"
+                    fill="#1A47B8"
+                  />
+                </svg>
+                English (US)
+              </button>
+              <!-- Dropdown -->
+              <div
+                class="z-50 hidden bg-neutral-primary-medium border border-default-medium rounded-base shadow-lg w-44"
+                id="language-dropdown-menu"
+              >
+                <ul class="p-2 text-sm text-body font-medium" role="none">
+                  <li>
+                    <a
+                      href="#"
+                      class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                      role="menuitem"
+                    >
+                      <div class="inline-flex items-center">
+                        <svg
+                          class="h-4 w-4 me-1.5"
+                          viewBox="0 0 18 18"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M9.00023 16.5C13.1425 16.5 16.5005 13.1421 16.5005 9C16.5005 4.85786 13.1425 1.5 9.00023 1.5C4.85797 1.5 1.5 4.85786 1.5 9C1.5 13.1421 4.85797 16.5 9.00023 16.5Z"
+                            fill="white"
+                          />
+                          <path
+                            d="M8.67548 8.99996H16.5012C16.5012 8.32308 16.4109 7.66735 16.2428 7.04358H8.67548V8.99996Z"
+                            fill="#D80027"
+                          />
+                          <path
+                            d="M8.67548 5.08712H15.4004C14.9413 4.338 14.3543 3.67585 13.6699 3.13074H8.67548V5.08712Z"
+                            fill="#D80027"
+                          />
+                          <path
+                            d="M9.0005 16.5001C10.7655 16.5001 12.3878 15.89 13.6689 14.8698H4.33209C5.61318 15.89 7.23548 16.5001 9.0005 16.5001Z"
+                            fill="#D80027"
+                          />
+                          <path
+                            d="M2.60125 12.9132H15.4C15.7686 12.3118 16.0545 11.6543 16.2425 10.9567H1.75879C1.94679 11.6543 2.23265 12.3118 2.60125 12.9132Z"
+                            fill="#D80027"
+                          />
+                          <path
+                            d="M4.97397 2.67114H5.65741L5.0217 3.13297L5.26453 3.88024L4.62884 3.41841L3.99316 3.88024L4.20292 3.23468C3.6432 3.7009 3.15262 4.24713 2.74834 4.85575H2.96732L2.56266 5.14972C2.49962 5.25489 2.43915 5.36173 2.38121 5.47015L2.57444 6.06485L2.21393 5.80293C2.12432 5.99279 2.04235 6.18692 1.96867 6.3851L2.18156 7.04036H2.96732L2.33161 7.50219L2.57444 8.24947L1.93876 7.78764L1.55798 8.0643C1.51986 8.37066 1.5 8.6827 1.5 8.99941H8.99964C8.99964 4.85763 8.99964 4.36934 8.99964 1.5C7.51811 1.5 6.13703 1.92975 4.97397 2.67114ZM5.26453 8.24947L4.62884 7.78764L3.99316 8.24947L4.23599 7.50219L3.60028 7.04036H4.38604L4.62884 6.29309L4.87165 7.04036H5.65741L5.0217 7.50219L5.26453 8.24947ZM5.0217 5.31758L5.26453 6.06485L4.62884 5.60303L3.99316 6.06485L4.23599 5.31758L3.60028 4.85575H4.38604L4.62884 4.10848L4.87165 4.85575H5.65741L5.0217 5.31758ZM7.95461 8.24947L7.31893 7.78764L6.68325 8.24947L6.92608 7.50219L6.29037 7.04036H7.07613L7.31893 6.29309L7.56173 7.04036H8.34749L7.71178 7.50219L7.95461 8.24947ZM7.71178 5.31758L7.95461 6.06485L7.31893 5.60303L6.68325 6.06485L6.92608 5.31758L6.29037 4.85575H7.07613L7.31893 4.10848L7.56173 4.85575H8.34749L7.71178 5.31758ZM7.71178 3.13297L7.95461 3.88024L7.31893 3.41841L6.68325 3.88024L6.92608 3.13297L6.29037 2.67114H7.07613L7.31893 1.92386L7.56173 2.67114H8.34749L7.71178 3.13297Z"
+                            fill="#1A47B8"
+                          />
+                        </svg>
+                        English (US)
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                      role="menuitem"
+                    >
+                      <div class="inline-flex items-center">
+                        <svg
+                          class="h-4 w-4 me-1.5"
+                          viewBox="0 0 18 18"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M1.96631 11.6087C3.02601 14.4647 5.77508 16.5 8.99981 16.5C12.2245 16.5 14.9736 14.4647 16.0333 11.6087L8.99981 10.9565L1.96631 11.6087Z"
+                            fill="#FFDA44"
+                          />
+                          <path
+                            d="M8.99981 1.5C5.77508 1.5 3.02601 3.53531 1.96631 6.39132L8.99981 7.04347L16.0333 6.39129C14.9736 3.53531 12.2245 1.5 8.99981 1.5Z"
+                            fill="black"
+                          />
+                          <path
+                            d="M1.96649 6.39136C1.66503 7.20385 1.5 8.08264 1.5 9.00004C1.5 9.91744 1.66503 10.7962 1.96649 11.6087H16.0335C16.335 10.7962 16.5 9.91744 16.5 9.00004C16.5 8.08264 16.335 7.20385 16.0335 6.39136H1.96649Z"
+                            fill="#D80027"
+                          />
+                        </svg>
+                        Deutsch
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                      role="menuitem"
+                    >
+                      <div class="inline-flex items-center">
+                        <svg
+                          class="h-4 w-4 me-1.5"
+                          viewBox="0 0 18 18"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M9 16.5C13.1421 16.5 16.5 13.1421 16.5 9C16.5 4.85786 13.1421 1.5 9 1.5C4.85786 1.5 1.5 4.85786 1.5 9C1.5 13.1421 4.85786 16.5 9 16.5Z"
+                            fill="white"
+                          />
+                          <path
+                            d="M16.5012 9.00018C16.5012 5.77544 14.4659 3.02637 11.6099 1.96667V16.0337C14.4659 14.974 16.5012 12.2249 16.5012 9.00018Z"
+                            fill="#D80027"
+                          />
+                          <path
+                            d="M1.5 8.99994C1.5 12.2247 3.53531 14.9737 6.39132 16.0334V1.96643C3.53531 3.02613 1.5 5.7752 1.5 8.99994Z"
+                            fill="#249F58"
+                          />
+                        </svg>
+                        Italiano
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                      role="menuitem"
+                    >
+                      <div class="inline-flex items-center">
+                        <svg
+                          class="h-4 w-4 me-1.5"
+                          viewBox="0 0 18 18"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M9 16.5C13.1421 16.5 16.5 13.1421 16.5 9C16.5 4.85786 13.1421 1.5 9 1.5C4.85786 1.5 1.5 4.85786 1.5 9C1.5 13.1421 4.85786 16.5 9 16.5Z"
+                            fill="#D80027"
+                          />
+                          <path
+                            d="M5.60449 6.06458L6.25195 8.05676H8.34668L6.65332 9.29016L7.30078 11.2823L5.60449 10.0519L3.9082 11.2823L4.55859 9.29016L2.8623 8.05676H4.95703L5.60449 6.06458Z"
+                            fill="#FFDA44"
+                          />
+                          <path
+                            d="M10.3906 13.1162L9.89551 12.5068L9.16309 12.791L9.58789 12.1318L9.09277 11.5195L9.85156 11.7217L10.2793 11.0625L10.3203 11.8477L11.082 12.0498L10.3467 12.3311L10.3906 13.1162Z"
+                            fill="#FFDA44"
+                          />
+                          <path
+                            d="M11.375 11.3291L11.6094 10.5791L10.9678 10.125L11.7529 10.1133L11.9844 9.36328L12.2393 10.1074L13.0244 10.0986L12.3945 10.5674L12.6465 11.3115L12.0049 10.8574L11.375 11.3291Z"
+                            fill="#FFDA44"
+                          />
+                          <path
+                            d="M12.7041 7.00488L12.3584 7.71094L12.9209 8.25879L12.1445 8.14746L11.7988 8.85059L11.6641 8.07715L10.8848 7.96582L11.582 7.59961L11.4473 6.82324L12.0098 7.37109L12.7041 7.00488Z"
+                            fill="#FFDA44"
+                          />
+                          <path
+                            d="M10.4126 4.86621L10.354 5.64844L11.0835 5.94434L10.3188 6.13184L10.2632 6.91699L9.8501 6.24902L9.08545 6.43652L9.59229 5.83594L9.17627 5.1709L9.90576 5.4668L10.4126 4.86621Z"
+                            fill="#FFDA44"
+                          />
+                        </svg>
+                        中文 (繁體)
+                      </div>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <button
+                data-collapse-toggle="navbar-language"
+                type="button"
+                class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary"
+                aria-controls="navbar-language"
+                aria-expanded="false"
+              >
+                <span class="sr-only">Open main menu</span>
+                <svg
+                  class="w-6 h-6"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                    d="M5 7h14M5 12h14M5 17h14"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div
+              class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1"
+              id="navbar-language"
+            >
+              <ul
+                class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary"
+              >
+                <li>
+                  <a
+                    href="#home"
+                    class="block py-2 px-3 text-white bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0"
+                    aria-current="page"
+                    >Home</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#about"
+                    class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
+                    >About</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#engine"
+                    class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
+                    >Our Engines</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#models"
+                    class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
+                    >Pricing</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#contact"
+                    class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </section>
+    <section id="home">
+      
+      <div class="introvideo">
+        <video id="video" muted playsinline preload="auto" webkit-playsinline>
+          <source src="./assets/0025-0200.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+<section
+  id="about"
+  class="min-h-screen flex flex-col lg:flex-row items-center justify-between px-5 sm:px-8 md:px-12 lg:px-20 py-12 md:py-16 gap-12"
+>
+  <!-- Left Side -->
+  <div class="w-full lg:w-[45%] text-white">
+    <div class="max-w-[550px]">
+
+      <h1
+        data-aos="fade-up"
+        data-aos-duration="3000"
+        class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6"
+      >
+        BMW M4 Competition
+      </h1>
+
+      <p
+        data-aos="fade-up"
+        data-aos-duration="3000"
+        class="text-base sm:text-lg leading-7 md:leading-8 text-gray-300"
+      >
+        The BMW M4 Competition combines breathtaking performance,
+        aggressive styling, and cutting-edge technology.
+        Powered by a twin-turbocharged inline-six engine producing
+        over 500 horsepower, the M4 delivers exceptional speed,
+        precision handling, and an unforgettable driving experience.
+      </p>
+
+      <p
+        data-aos="fade-up"
+        data-aos-duration="3000"
+        class="mt-6 text-base sm:text-lg leading-7 md:leading-8 text-gray-300"
+      >
+        Explore the vehicle in full 360° and discover every detail,
+        from its aerodynamic body design to its premium interior
+        craftsmanship.
+      </p>
+
+      <button
+        class="mt-8 px-6 sm:px-8 py-3 bg-blue-600 rounded-lg hover:bg-blue-700 transition"
+      >
+        Explore More
+      </button>
+
+    </div>
+  </div>
+
+  <!-- Right Side -->
+  <div class="w-full lg:w-[55%] flex justify-center">
+    <model-viewer
+      class="w-full max-w-[900px] h-[280px] sm:h-[400px] md:h-[500px] lg:h-[650px] xl:h-[750px]"
+      src="./assets/untitled.glb"
+      camera-controls
+      auto-rotate
+      autoplay
+      disable-zoom
+      shadow-intensity="1"
+    >
+    </model-viewer>
+  </div>
+</section>
+<section id="engine" class="min-h-screen py-12 md:py-20">
+
+  <h1
+    data-aos="fade-up"
+    data-aos-duration="3000"
+    class="text-center text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-12 md:mb-16 text-white px-4"
+  >
+    Powerful V8 Engine
+  </h1>
+
+  <div
+    class="flex flex-col lg:flex-row items-center justify-center gap-10 lg:gap-20 px-4 sm:px-8 md:px-12 lg:px-20"
+  >
+
+    <!-- Engine 1 -->
+    <div class="text-center w-full lg:w-auto">
+      <model-viewer
+        class="w-full max-w-[500px] h-[250px] sm:h-[320px] md:h-[400px] mx-auto"
+        src="./assets/animated_engine_v8.glb"
+        camera-controls
+        autoplay
+        disable-zoom
+        auto-rotate
+      >
+      </model-viewer>
+
+      <h2 class="text-xl md:text-2xl font-semibold mt-4 text-white">
+        Animated Engine View
+      </h2>
+    </div>
+
+    <!-- Engine 2 -->
+    <div class="text-center w-full lg:w-auto">
+      <model-viewer
+        class="w-full max-w-[500px] h-[250px] sm:h-[320px] md:h-[400px] mx-auto"
+        src="./assets/v8_engine.glb"
+        camera-controls
+        autoplay
+        disable-zoom
+        auto-rotate
+      >
+      </model-viewer>
+
+      <h2 class="text-xl md:text-2xl font-semibold mt-4 text-white">
+        Internal Components
+      </h2>
+    </div>
+
+  </div>
+
+</section>
+<section class="models px-4 md:px-8 lg:px-16 py-16" id="models">
+
+  <h1
+    data-aos="fade-up"
+    data-aos-duration="3000"
+    class="text-3xl md:text-5xl lg:text-6xl font-bold text-center"
+  >
+    Discover BMW Models
+  </h1>
+
+  <p
+    data-aos="fade-up"
+    data-aos-duration="3000"
+    class="text-base md:text-lg lg:text-xl text-center max-w-3xl mx-auto mt-6"
+  >
+    Explore the ultimate driving machines built for performance,
+    luxury, and innovation.
+  </p>
+
+  <div class="cards-container flex flex-col md:flex-row flex-wrap justify-center gap-8 mt-16">
+
+    <!-- CARD 1 -->
+    <div class="card w-full sm:max-w-md lg:w-[350px]">
+      <img src="./assets/1.webp" alt="BMW M4 Competition" class="w-full h-auto">
+
+      <div class="card-content">
+        <h2>BMW M4 Competition</h2>
+        <p>
+          A high-performance sports coupe delivering exceptional power,
+          precision handling, and aggressive styling.
+        </p>
+
+        <div class="card-footer">
+          <span>₹2.04 Cr</span>
+          <button>Explore</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card w-full sm:max-w-md lg:w-[350px]">
+      <img src="./assets/2-removebg-preview.png" alt="BMW M5 CS" class="w-full h-auto">
+
+      <div class="card-content">
+        <h2>BMW M5 CS</h2>
+        <p>
+          The most powerful BMW sedan combining track-level performance
+          with executive luxury.
+        </p>
+
+        <div class="card-footer">
+          <span>₹1.45 Cr</span>
+          <button>Explore</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card w-full sm:max-w-md lg:w-[350px]">
+      <img src="./assets/3-removebg-preview.png" alt="BMW i8" class="w-full h-auto">
+
+      <div class="card-content">
+        <h2>BMW i8</h2>
+        <p>
+          A futuristic hybrid supercar featuring iconic design and
+          cutting-edge technology.
+        </p>
+
+        <div class="card-footer">
+          <span>₹2.54 Cr</span>
+          <button>Explore</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+<section id="contact" class="min-h-screen py-12 md:py-20">
+
+  <!-- Heading -->
+  <div class="text-center px-6 md:px-12 lg:px-20 py-10 md:py-16">
+    <h1
+      data-aos="fade-up"
+      data-aos-duration="3000"
+      class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white"
+    >
+      Get the support you need.
+    </h1>
+
+    <p
+      data-aos="fade-up"
+      data-aos-duration="3000"
+      class="text-base sm:text-lg md:text-xl lg:text-2xl pt-6 md:pt-10 max-w-4xl mx-auto text-gray-300"
+    >
+      Have questions about finance products or planning your next vehicle?
+      We offer clear, timely assistance tailored to your needs.
+    </p>
+  </div>
+
+  <!-- Form -->
+  <div class="w-full px-4 sm:px-6 md:px-8 pb-16">
+    <form class="w-full max-w-sm sm:max-w-xl md:max-w-2xl mx-auto">
+
+      <!-- Email -->
+      <div class="relative z-0 w-full mb-6 group">
+        <input
+          type="email"
+          id="floating_email"
+          class="block py-3 px-0 w-full text-sm text-white bg-transparent border-0 border-b-2 border-gray-600 appearance-none focus:outline-none focus:ring-0 focus:border-blue-500 peer"
+          placeholder=" "
+          required
+        />
+        <label
+          for="floating_email"
+          class="absolute text-sm text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6"
+        >
+          Email Address
+        </label>
+      </div>
+
+      <!-- Password -->
+      <div class="relative z-0 w-full mb-6 group">
+        <input
+          type="password"
+          id="floating_password"
+          class="block py-3 px-0 w-full text-sm text-white bg-transparent border-0 border-b-2 border-gray-600 appearance-none focus:outline-none focus:ring-0 focus:border-blue-500 peer"
+          placeholder=" "
+          required
+        />
+        <label
+          for="floating_password"
+          class="absolute text-sm text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6"
+        >
+          Password
+        </label>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="relative z-0 w-full mb-6 group">
+        <input
+          type="password"
+          id="floating_repeat_password"
+          class="block py-3 px-0 w-full text-sm text-white bg-transparent border-0 border-b-2 border-gray-600 appearance-none focus:outline-none focus:ring-0 focus:border-blue-500 peer"
+          placeholder=" "
+          required
+        />
+        <label
+          for="floating_repeat_password"
+          class="absolute text-sm text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6"
+        >
+          Confirm Password
+        </label>
+      </div>
+
+      <!-- Name Row -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="relative z-0 w-full group">
+          <input
+            type="text"
+            id="floating_first_name"
+            class="block py-3 px-0 w-full text-sm text-white bg-transparent border-0 border-b-2 border-gray-600 appearance-none focus:outline-none focus:ring-0 focus:border-blue-500 peer"
+            placeholder=" "
+            required
+          />
+          <label
+            for="floating_first_name"
+            class="absolute text-sm text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6"
+          >
+            First Name
+          </label>
+        </div>
+
+        <div class="relative z-0 w-full group">
+          <input
+            type="text"
+            id="floating_last_name"
+            class="block py-3 px-0 w-full text-sm text-white bg-transparent border-0 border-b-2 border-gray-600 appearance-none focus:outline-none focus:ring-0 focus:border-blue-500 peer"
+            placeholder=" "
+            required
+          />
+          <label
+            for="floating_last_name"
+            class="absolute text-sm text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6"
+          >
+            Last Name
+          </label>
+        </div>
+      </div>
+
+      <!-- Phone + Company -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+        <div class="relative z-0 w-full group">
+          <input
+            type="tel"
+            id="floating_phone"
+            class="block py-3 px-0 w-full text-sm text-white bg-transparent border-0 border-b-2 border-gray-600 appearance-none focus:outline-none focus:ring-0 focus:border-blue-500 peer"
+            placeholder=" "
+            required
+          />
+          <label
+            for="floating_phone"
+            class="absolute text-sm text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6"
+          >
+            Phone Number
+          </label>
+        </div>
+
+        <div class="relative z-0 w-full group">
+          <input
+            type="text"
+            id="floating_company"
+            class="block py-3 px-0 w-full text-sm text-white bg-transparent border-0 border-b-2 border-gray-600 appearance-none focus:outline-none focus:ring-0 focus:border-blue-500 peer"
+            placeholder=" "
+            required
+          />
+          <label
+            for="floating_company"
+            class="absolute text-sm text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6"
+          >
+            Company (Ex. Google)
+          </label>
+        </div>
+      </div>
+
+      <!-- Submit Button -->
+      <div class="mt-10 text-center">
+        <button
+          type="submit"
+          class="w-full sm:w-auto px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition duration-300"
+        >
+          Submit
+        </button>
+      </div>
+
+    </form>
+  </div>
+
+</section>
+
+
+
+
+<section id="footer">
+
+
+<footer class="bg-neutral-primary mt-20">
+    <div class="mx-auto w-full max-w-screen-xl">
+      <div class="grid grid-cols-2 gap-8 px-4 py-6 lg:py-8 md:grid-cols-4">
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Company</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class=" hover:underline">About</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Careers</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Brand Center</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Blog</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Help center</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Discord Server</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Twitter</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Facebook</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Legal</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Privacy Policy</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Licensing</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Terms &amp; Conditions</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Download</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">iOS</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Android</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Windows</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">MacOS</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="px-4 py-6 bg-neutral-secondary-soft md:flex md:items-center md:justify-between">
+        <span class="text-sm text-body sm:text-center">© 2023 <a href="https://flowbite.com/">Flowbite™</a>. All Rights Reserved.
+        </span>
+        <div class="flex mt-4 sm:justify-center md:mt-0 space-x-2 rtl:space-x-reverse">
+          <a href="#" class="text-body hover:text-heading">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z" clip-rule="evenodd"/></svg>
+                <span class="sr-only">Facebook page</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M18.942 5.556a16.3 16.3 0 0 0-4.126-1.3 12.04 12.04 0 0 0-.529 1.1 15.175 15.175 0 0 0-4.573 0 11.586 11.586 0 0 0-.535-1.1 16.274 16.274 0 0 0-4.129 1.3 17.392 17.392 0 0 0-2.868 11.662 15.785 15.785 0 0 0 4.963 2.521c.41-.564.773-1.16 1.084-1.785a10.638 10.638 0 0 1-1.706-.83c.143-.106.283-.217.418-.331a11.664 11.664 0 0 0 10.118 0c.137.114.277.225.418.331-.544.328-1.116.606-1.71.832a12.58 12.58 0 0 0 1.084 1.785 16.46 16.46 0 0 0 5.064-2.595 17.286 17.286 0 0 0-2.973-11.59ZM8.678 14.813a1.94 1.94 0 0 1-1.8-2.045 1.93 1.93 0 0 1 1.8-2.047 1.918 1.918 0 0 1 1.8 2.047 1.929 1.929 0 0 1-1.8 2.045Zm6.644 0a1.94 1.94 0 0 1-1.8-2.045 1.93 1.93 0 0 1 1.8-2.047 1.919 1.919 0 0 1 1.8 2.047 1.93 1.93 0 0 1-1.8 2.045Z"/></svg>
+                <span class="sr-only">Discord community</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+            <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.795 10.533 20.68 2h-3.073l-5.255 6.517L7.69 2H1l7.806 10.91L1.47 22h3.074l5.705-7.07L15.31 22H22l-8.205-11.467Zm-2.38 2.95L9.97 11.464 4.36 3.627h2.31l4.528 6.317 1.443 2.02 6.018 8.409h-2.31l-4.934-6.89Z"/></svg>
+            <span class="sr-only">Twitter page</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.006 2a9.847 9.847 0 0 0-6.484 2.44 10.32 10.32 0 0 0-3.393 6.17 10.48 10.48 0 0 0 1.317 6.955 10.045 10.045 0 0 0 5.4 4.418c.504.095.683-.223.683-.494 0-.245-.01-1.052-.014-1.908-2.78.62-3.366-1.21-3.366-1.21a2.711 2.711 0 0 0-1.11-1.5c-.907-.637.07-.621.07-.621.317.044.62.163.885.346.266.183.487.426.647.71.135.253.318.476.538.655a2.079 2.079 0 0 0 2.37.196c.045-.52.27-1.006.635-1.37-2.219-.259-4.554-1.138-4.554-5.07a4.022 4.022 0 0 1 1.031-2.75 3.77 3.77 0 0 1 .096-2.713s.839-.275 2.749 1.05a9.26 9.26 0 0 1 5.004 0c1.906-1.325 2.74-1.05 2.74-1.05.37.858.406 1.828.101 2.713a4.017 4.017 0 0 1 1.029 2.75c0 3.939-2.339 4.805-4.564 5.058a2.471 2.471 0 0 1 .679 1.897c0 1.372-.012 2.477-.012 2.814 0 .272.18.592.687.492a10.05 10.05 0 0 0 5.388-4.421 10.473 10.473 0 0 0 1.313-6.948 10.32 10.32 0 0 0-3.39-6.165A9.847 9.847 0 0 0 12.007 2Z" clip-rule="evenodd"/></svg>
+                <span class="sr-only">GitHub account</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 10 10A10.009 10.009 0 0 0 12 2Zm6.613 4.614a8.523 8.523 0 0 1 1.93 5.32 20.093 20.093 0 0 0-5.949-.274c-.059-.149-.122-.292-.184-.441a23.879 23.879 0 0 0-.566-1.239 11.41 11.41 0 0 0 4.769-3.366ZM10 3.707a8.82 8.82 0 0 1 2-.238 8.5 8.5 0 0 1 5.664 2.152 9.608 9.608 0 0 1-4.476 3.087A45.755 45.755 0 0 0 10 3.707Zm-6.358 6.555a8.57 8.57 0 0 1 4.73-5.981 53.99 53.99 0 0 1 3.168 4.941 32.078 32.078 0 0 1-7.9 1.04h.002Zm2.01 7.46a8.51 8.51 0 0 1-2.2-5.707v-.262a31.641 31.641 0 0 0 8.777-1.219c.243.477.477.964.692 1.449-.114.032-.227.067-.336.1a13.569 13.569 0 0 0-6.942 5.636l.009.003ZM12 20.556a8.508 8.508 0 0 1-5.243-1.8 11.717 11.717 0 0 1 6.7-5.332.509.509 0 0 1 .055-.02 35.65 35.65 0 0 1 1.819 6.476 8.476 8.476 0 0 1-3.331.676Zm4.772-1.462A37.232 37.232 0 0 0 15.113 13a12.513 12.513 0 0 1 5.321.364 8.56 8.56 0 0 1-3.66 5.73h-.002Z" clip-rule="evenodd"/></svg>
+                <span class="sr-only">Dribbble account</span>
+            </a>
+        </div>
+      </div>
+    </div>
+</footer>
+
+</section>
+
+
+
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      const video = document.getElementById("video");
+
+      video.addEventListener("loadedmetadata", () => {
+        video.pause();
+
+        gsap.to(video, {
+          currentTime: video.duration,
+
+          ease: "none",
+
+          scrollTrigger: {
+            trigger: ".introvideo",
+
+            start: "top top",
+
+            end: "+=3000",
+
+            scrub: 2,
+
+            pin: true,
+        
+          },
+        });
+      });
+    </script>
+  </body>
+  <script>
+  AOS.init();
+</script>
+</html>
